@@ -6,19 +6,21 @@
 
 ### [企业云Nextcloud](https://cloud.hongsi.work:5381/)
 
-### [生产日志SFTP](http://222.249.138.54:20080/)
+### [Gitea](https://gitea.hongsi.work:3000/)
+
+### [生产SFTP](http://sftp.hongsi.work:20080/)
 
 `sftp/http/webdav port: 20022/20080/20090`
 
-### [技术开发SFTP](http://222.249.138.54:18080/)
+### [技术SFTP](http://sftp.hongsi.work:18080/)
 
 `sftp/http/webdav port: 2022/18080/18090`
 
-### [NAS系统](http://222.249.138.54:5000/)
+### [实验室NAS](http://sftp.hongsi.work:5000/)
 
 `sftp/http/https port: 5022/5000/5001`
 
-### [VPN软件下载](https://www.leagsoft.com/doc/article/103107.html)
+### [VPN软件](https://www.leagsoft.com/doc/article/103107.html)
 
 ### [CRM系统](http://crm.hongsi.work:9065/)
 
