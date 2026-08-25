@@ -2,7 +2,7 @@
 
 ### [官网](http://www.hongsi-ic.com/)
 
-### [邮箱系统](https://mail.hongsi-ic.com/)
+### [邮箱系统](https://s4.chinaemail.cn/webmail/webmail.php?r=site/index/domain/hongsi-ic.com)
 
 ### [企业云Nextcloud](https://cloud.hongsi.work:5381/)
 
