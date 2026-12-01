@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **[官网](http://www.hongsi-ic.com/)** | 宏思电子官方网站 |
 | **[邮箱系统](https://s4.chinaemail.cn/webmail/webmail.php?r=site/index/domain/hongsi-ic.com)** | 企业网页邮箱 |
-| **[公示系统](http://www.hongsi.work:50200/)** | 内部信息公示 |
+| **[工时系统](http://www.hongsi.work:50200/)** | 项目与工时信息 |
 | **[企业云 Nextcloud](https://cloud.hongsi.work:5381/)** | 企业网盘与文件协作 |
 
 ## 研发与文件服务
